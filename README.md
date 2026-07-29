@@ -35,9 +35,14 @@ Proyek ini bertujuan untuk mengidentifikasi indikator kunci yang berdampak pada 
 
 ## Rekomendasi Strategis
 
-📌 **Pemerataan Akses Test Prep:** Mewajibkan atau memfasilitasi program *test preparation* terutama bagi siswa kategori "Rendah" (28.5%) dan "Sedang" (26.1%).
-🧮 **Klinik Belajar Matematika:** Menyelenggarakan bimbingan/pendampingan intensif khusus mata pelajaran Matematika guna mendongkrak rata-rata nilai terendah.
-🤝 **Targeted Mentoring:** Memberikan perhatian dan dukungan belajar ekstra bagi siswa dengan latar belakang pendidikan orang tua *High School*.
+📌 **Pemerataan Akses Test Prep** 
+  * Mewajibkan atau memfasilitasi program *test preparation* terutama bagi siswa kategori "Rendah" (28.5%) dan "Sedang" (26.1%).
+    
+🧮 **Klinik Belajar Matematika** 
+  * Menyelenggarakan bimbingan/pendampingan intensif khusus mata pelajaran Matematika guna mendongkrak rata-rata nilai terendah.
+    
+🤝 **Targeted Mentoring** 
+  * Memberikan perhatian dan dukungan belajar ekstra bagi siswa dengan latar belakang pendidikan orang tua *High School*.
 
 ---
 
