@@ -22,20 +22,20 @@ Proyek ini bertujuan untuk mengidentifikasi indikator kunci yang berdampak pada 
 
 ## Temuan Utama (Key Insights)
 
-1. 🚀 **Test Preparation Course sebagai *Game Changer***
+🚀 **Test Preparation Course sebagai *Game Changer***
    * Siswa yang menyelesaikan *test prep course* meraih nilai rata-rata **73**, sedangkan yang tidak mengikuti hanya **65** (+8 poin).
-2. 📚 **Tantangan Utama di Mata Pelajaran Matematika**
+📚 **Tantangan Utama di Mata Pelajaran Matematika**
    * Rata-rata nilai **Matematika (66.09)** merupakan yang terendah jika dibandingkan dengan *Reading* (69.17) dan *Writing* (68.05).
-3. 🎓 **Pengaruh Latar Belakang Pendidikan Orang Tua**
+🎓 **Pengaruh Latar Belakang Pendidikan Orang Tua**
    * Terdapat korelasi positif linear: Semakin tinggi tingkat pendidikan orang tua (*Master's Degree* = 73.65), semakin tinggi rata-rata skor yang didapatkan siswa (*High School* = 64.75).
 
 ---
 
 ## Rekomendasi Strategis
 
-* 📌 **Pemerataan Akses Test Prep:** Mewajibkan atau memfasilitasi program *test preparation* terutama bagi siswa kategori "Rendah" (28.5%) dan "Sedang" (26.1%).
-* 🧮 **Klinik Belajar Matematika:** Menyelenggarakan bimbingan/pendampingan intensif khusus mata pelajaran Matematika guna mendongkrak rata-rata nilai terendah.
-* 🤝 **Targeted Mentoring:** Memberikan perhatian dan dukungan belajar ekstra bagi siswa dengan latar belakang pendidikan orang tua *High School*.
+📌 **Pemerataan Akses Test Prep:** Mewajibkan atau memfasilitasi program *test preparation* terutama bagi siswa kategori "Rendah" (28.5%) dan "Sedang" (26.1%).
+🧮 **Klinik Belajar Matematika:** Menyelenggarakan bimbingan/pendampingan intensif khusus mata pelajaran Matematika guna mendongkrak rata-rata nilai terendah.
+🤝 **Targeted Mentoring:** Memberikan perhatian dan dukungan belajar ekstra bagi siswa dengan latar belakang pendidikan orang tua *High School*.
 
 ---
 
