@@ -44,18 +44,18 @@ Proyek ini bertujuan untuk mengidentifikasi indikator kunci yang berdampak pada 
 ```text
 AnalisisPerformaSiswaDalamMengikutiUjian_Portofolio/
 ├── Dataset/
-│   └── students_performance_dashboard.xlsx    # Dataset hasil olahan
+│   └── students_performance_dashboard.xlsx    
 ├── Images/
-│   ├── Distribusi Kategori Performa.png       # Grafik eksplorasi data Python
+│   ├── Distribusi Kategori Performa.png       
 │   ├── Distribusi Nilai Mata Pelajaran.png
 │   ├── Distribusi Perolehan Nilai Berdasarkan Gender.png
 │   ├── Distribusi Total Skor.png
 │   ├── Korelasi Nilai Keseluruhan.png
 │   └── Korelasi Perolehan Nilai Antar-Mata Pelajaran.png
 ├── Notebook/
-│   ├── AnalisisPerformaSiswaUjian.ipynb       # Jupyter Notebook (EDA & Modeling)
-│   └── analisisperformasiswaujian.py         # Script Python
+│   ├── AnalisisPerformaSiswaUjian.ipynb       
+│   └── analisisperformasiswaujian.py         
 ├── Visualization/
 │   ├── Dashboard Analisis Performa Siswa dalam Mengikuti Ujian.pdf
 │   └── Insight Analisis Performa Siswa dalam Mengikuti Ujian.pdf
-└── README.md                                  # Dokumentasi proyek
+└── README.md                                  
