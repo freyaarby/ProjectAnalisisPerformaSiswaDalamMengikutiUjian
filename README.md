@@ -13,7 +13,7 @@ Repositori ini berisi analisis data komprehensif mengenai faktor-faktor yang mem
 Proyek ini bertujuan untuk mengidentifikasi indikator kunci yang berdampak pada hasil ujian siswa (*Math*, *Reading*, dan *Writing*). Dataset berisi **1.000 data siswa** dengan beberapa faktor pendukung seperti keikutsertaan *Test Preparation Course*, latar belakang pendidikan orang tua, jenis kelamin, dan tipe makan siang.
 
 ### Metrics Utama:
-* **Total Siswa:** 1,000
+* **Total Siswa:** 1000
 * **Skor Rata-Rata Overall:** 67.77
 * **Skor Tertinggi:** 100.00
 * **Skor Terendah:** 9.00
