@@ -8,11 +8,11 @@ Repositori ini berisi analisis data komprehensif mengenai faktor-faktor yang mem
 
 ---
 
-## 📌 Ringkasan Proyek
+## Ringkasan Proyek
 
 Proyek ini bertujuan untuk mengidentifikasi indikator kunci yang berdampak pada hasil ujian siswa (*Math*, *Reading*, dan *Writing*). Dataset berisi **1.000 data siswa** dengan beberapa faktor pendukung seperti keikutsertaan *Test Preparation Course*, latar belakang pendidikan orang tua, jenis kelamin, dan tipe makan siang.
 
-### 📈 Metrics Utama:
+### Metrics Utama:
 * **Total Siswa:** 1,000
 * **Skor Rata-Rata Overall:** 67.77
 * **Skor Tertinggi:** 100.00
@@ -20,7 +20,7 @@ Proyek ini bertujuan untuk mengidentifikasi indikator kunci yang berdampak pada 
 
 ---
 
-## 🔍 Temuan Utama (Key Insights)
+## Temuan Utama (Key Insights)
 
 1. 🚀 **Test Preparation Course sebagai *Game Changer***
    * Siswa yang menyelesaikan *test prep course* meraih nilai rata-rata **73**, sedangkan yang tidak mengikuti hanya **65** (+8 poin).
@@ -31,7 +31,7 @@ Proyek ini bertujuan untuk mengidentifikasi indikator kunci yang berdampak pada 
 
 ---
 
-## 💡 Rekomendasi Strategis
+## Rekomendasi Strategis
 
 * 📌 **Pemerataan Akses Test Prep:** Mewajibkan atau memfasilitasi program *test preparation* terutama bagi siswa kategori "Rendah" (28.5%) dan "Sedang" (26.1%).
 * 🧮 **Klinik Belajar Matematika:** Menyelenggarakan bimbingan/pendampingan intensif khusus mata pelajaran Matematika guna mendongkrak rata-rata nilai terendah.
@@ -39,7 +39,7 @@ Proyek ini bertujuan untuk mengidentifikasi indikator kunci yang berdampak pada 
 
 ---
 
-## 📁 Struktur Repositori
+## Struktur Repositori
 
 ```text
 AnalisisPerformaSiswaDalamMengikutiUjian_Portofolio/
