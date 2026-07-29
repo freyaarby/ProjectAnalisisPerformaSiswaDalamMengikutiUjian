@@ -24,8 +24,10 @@ Proyek ini bertujuan untuk mengidentifikasi indikator kunci yang berdampak pada 
 
 🚀 **Test Preparation Course sebagai *Game Changer***
    * Siswa yang menyelesaikan *test prep course* meraih nilai rata-rata **73**, sedangkan yang tidak mengikuti hanya **65** (+8 poin).
+     
 📚 **Tantangan Utama di Mata Pelajaran Matematika**
    * Rata-rata nilai **Matematika (66.09)** merupakan yang terendah jika dibandingkan dengan *Reading* (69.17) dan *Writing* (68.05).
+     
 🎓 **Pengaruh Latar Belakang Pendidikan Orang Tua**
    * Terdapat korelasi positif linear: Semakin tinggi tingkat pendidikan orang tua (*Master's Degree* = 73.65), semakin tinggi rata-rata skor yang didapatkan siswa (*High School* = 64.75).
 
